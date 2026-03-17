@@ -1,0 +1,3 @@
+img1.jpg=Hello World
+img2.jpg=OpenAI GPT
+img3.jpg=Smart Goggles
